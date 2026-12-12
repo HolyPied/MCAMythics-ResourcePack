@@ -1,0 +1,37 @@
+MCAMythics - Proprietary License
+
+Copyright (c) 2026 HolyPied. All rights reserved.
+
+This software, including its source code, configuration files, documentation,
+resource pack (models, textures and item definitions) and build files
+(together, the "Software"), is the private property of the copyright holder.
+
+No license is granted to anyone except the copyright holder and the people the
+copyright holder has given written permission to. Without that written permission
+you may NOT:
+
+  1. use, run or install the Software, in whole or in part;
+  2. copy, reproduce or redistribute the Software, in source or compiled form,
+     including on a server, a website, a file host or another repository;
+  3. modify, adapt, translate, decompile or create derivative works from the Software;
+  4. sell, rent, lease, sublicense or otherwise make the Software available to others.
+
+Exception: players who join a server run by the copyright holder (or by someone the
+copyright holder has permitted) may download the resource pack and load it in Minecraft,
+only while playing on that server and for no other purpose. Any other use is not allowed:
+no use on another server or world, no copying, sharing or re-hosting the files, no editing
+or extracting them, and no selling.
+
+Having access to this repository, seeing the Software, or receiving a copy of it
+by accident or mistake does not give you any right to use it. If you received the
+Software without permission, delete it and tell the copyright holder.
+
+Third-party components keep their own licenses and are not covered by this notice.
+The Paper API and Minecraft are the property of their respective owners; this
+project is not affiliated with or endorsed by Mojang, Microsoft or PaperMC.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE
+OF THE SOFTWARE.
